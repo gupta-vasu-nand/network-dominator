@@ -1,0 +1,674 @@
+2026-04-21 18:38:03.771 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 18:38:03.915 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 19:10:37.957 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 44552 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 19:10:37.960 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 19:10:37.961 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 19:10:38.219 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 19:10:40.319 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 19:10:40.336 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 19:10:40.339 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 19:10:40.340 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 19:10:40.452 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2414 ms
+2026-04-21 19:10:40.847 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 19:10:41.263 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 19:10:41.499 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 19:10:42.300 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 19:10:42.375 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 19:10:42.409 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 19:10:42.421 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 5.592 seconds (process running for 6.613)
+2026-04-21 19:10:42.904 [RMI TCP Connection(1)-172.19.23.52] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 19:10:42.905 [RMI TCP Connection(1)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 19:10:42.907 [RMI TCP Connection(1)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 19:10:44.022 [http-nio-0.0.0.0-9090-exec-4] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 19:11:10.682 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 19:11:10.800 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 19:12:08.576 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 13976 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 19:12:08.579 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 19:12:08.580 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 19:12:08.779 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 19:12:10.593 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 19:12:10.607 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 19:12:10.609 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 19:12:10.610 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 19:12:10.724 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2080 ms
+2026-04-21 19:12:11.100 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 19:12:11.634 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 19:12:11.942 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 19:12:12.531 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 19:12:12.603 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 19:12:12.631 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 19:12:12.641 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 4.861 seconds (process running for 5.789)
+2026-04-21 19:12:13.796 [RMI TCP Connection(4)-172.19.23.52] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 19:12:13.797 [RMI TCP Connection(4)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 19:12:13.801 [RMI TCP Connection(4)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 19:12:16.201 [http-nio-0.0.0.0-9090-exec-10] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 19:13:13.819 [http-nio-0.0.0.0-9090-exec-3] ERROR o.v.n.e.GlobalExceptionHandler - Unhandled exception
+java.lang.NegativeArraySizeException: -521929125
+	at org.vng.networkdominator.service.impl.StreamingServiceImpl.streamFile(StreamingServiceImpl.kt:61)
+	at org.vng.networkdominator.controller.MediaController.streamMedia(MediaController.kt:27)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at kotlin.reflect.jvm.internal.calls.CallerImpl$Method.callMethod(CallerImpl.kt:97)
+	at kotlin.reflect.jvm.internal.calls.CallerImpl$Method$Instance.call(CallerImpl.kt:113)
+	at kotlin.reflect.jvm.internal.KCallableImpl.callDefaultMethod$kotlin_reflection(KCallableImpl.kt:250)
+	at kotlin.reflect.jvm.internal.KCallableImpl.callBy(KCallableImpl.kt:155)
+	at org.springframework.web.method.support.InvocableHandlerMethod$KotlinDelegate.invokeFunction(InvocableHandlerMethod.java:330)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:250)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:493)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:354)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:86)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:132)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.www.BasicAuthenticationFilter.doFilterInternal(BasicAuthenticationFilter.java:198)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:337)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:228)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-21 19:19:10.936 [pool-2-thread-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Disconnected - Session: mz1gay-1776692999599, IP: 127.0.0.1
+2026-04-21 19:20:13.971 [http-nio-0.0.0.0-9090-exec-9] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 19:21:13.286 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 19:27:10.937 [pool-2-thread-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Disconnected - Session: mz1gay-1776692999599, IP: 127.0.0.1
+2026-04-21 21:02:39.335 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 21:02:39.481 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 21:02:45.225 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 35692 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 21:02:45.227 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 21:02:45.228 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 21:02:45.470 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 21:02:47.793 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 21:02:47.809 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:02:47.811 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 21:02:47.812 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 21:02:47.950 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2643 ms
+2026-04-21 21:02:48.424 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 21:02:48.886 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 21:02:49.149 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 21:02:49.740 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 21:02:49.807 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:02:49.831 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 21:02:49.842 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 5.548 seconds (process running for 6.561)
+2026-04-21 21:02:49.997 [http-nio-0.0.0.0-9090-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 21:02:49.998 [http-nio-0.0.0.0-9090-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 21:02:50.000 [http-nio-0.0.0.0-9090-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 21:02:50.820 [http-nio-0.0.0.0-9090-exec-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 21:03:41.299 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 21:03:41.433 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 21:03:47.280 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 2472 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 21:03:47.282 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 21:03:47.283 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 21:03:47.525 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 21:03:50.343 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 21:03:50.363 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:03:50.367 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 21:03:50.367 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 21:03:50.495 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3120 ms
+2026-04-21 21:03:50.947 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 21:03:51.453 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 21:03:51.738 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 21:03:52.380 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 21:03:52.445 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:03:52.477 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 21:03:52.488 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 6.133 seconds (process running for 7.376)
+2026-04-21 21:03:53.188 [RMI TCP Connection(3)-172.19.23.52] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 21:03:53.188 [RMI TCP Connection(3)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 21:03:53.191 [RMI TCP Connection(3)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 21:03:54.909 [http-nio-0.0.0.0-9090-exec-2] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 21:04:38.698 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:04:41.198 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:16:17.842 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 21:16:17.957 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 21:16:22.360 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 37412 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 21:16:22.363 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 21:16:22.365 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 21:16:22.563 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 21:16:25.155 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 21:16:25.172 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:16:25.175 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 21:16:25.175 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 21:16:25.291 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2856 ms
+2026-04-21 21:16:25.712 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 21:16:26.193 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 21:16:26.477 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 21:16:27.019 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 21:16:27.078 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:16:27.105 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 21:16:27.115 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 5.535 seconds (process running for 6.408)
+2026-04-21 21:16:27.789 [RMI TCP Connection(3)-172.19.23.52] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 21:16:27.790 [RMI TCP Connection(3)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 21:16:27.793 [RMI TCP Connection(3)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 21:16:32.832 [http-nio-0.0.0.0-9090-exec-5] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 21:16:45.361 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:17:01.191 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:17:31.489 [http-nio-0.0.0.0-9090-exec-3] WARN  o.s.s.c.bcrypt.BCryptPasswordEncoder - Encoded password does not look like BCrypt
+2026-04-21 21:17:35.413 [http-nio-0.0.0.0-9090-exec-6] WARN  o.s.s.c.bcrypt.BCryptPasswordEncoder - Encoded password does not look like BCrypt
+2026-04-21 21:18:39.949 [http-nio-0.0.0.0-9090-exec-4] WARN  o.s.s.c.bcrypt.BCryptPasswordEncoder - Encoded password does not look like BCrypt
+2026-04-21 21:24:49.036 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 21:24:49.560 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 21:24:54.261 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 45680 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 21:24:54.263 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 21:24:54.264 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 21:24:54.471 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 21:24:56.633 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 21:24:56.650 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:24:56.653 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 21:24:56.654 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 21:24:56.781 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2454 ms
+2026-04-21 21:24:57.205 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 21:24:57.662 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 21:24:57.920 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 21:24:58.486 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 21:24:58.549 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:24:58.573 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 21:24:58.582 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 5.276 seconds (process running for 6.189)
+2026-04-21 21:24:59.236 [RMI TCP Connection(3)-172.19.23.52] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 21:24:59.237 [RMI TCP Connection(3)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 21:24:59.240 [RMI TCP Connection(3)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 21:25:03.667 [http-nio-0.0.0.0-9090-exec-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 21:31:20.634 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 21:31:20.884 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 21:31:25.282 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 10076 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 21:31:25.284 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 21:31:25.285 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 21:31:25.468 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 21:31:27.377 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 21:31:27.395 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:31:27.398 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 21:31:27.399 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 21:31:27.534 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2187 ms
+2026-04-21 21:31:27.998 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 21:31:28.495 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 21:31:28.770 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 21:31:29.318 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 21:31:29.375 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:31:29.401 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 21:31:29.411 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 4.81 seconds (process running for 5.641)
+2026-04-21 21:31:29.728 [RMI TCP Connection(3)-172.19.23.52] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 21:31:29.729 [RMI TCP Connection(3)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 21:31:29.731 [RMI TCP Connection(3)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 21:31:30.384 [http-nio-0.0.0.0-9090-exec-7] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 21:31:30.569 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:31:53.391 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:32:16.446 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:37:27.826 [pool-2-thread-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Disconnected - Session: mz1gay-1776692999599, IP: 127.0.0.1
+2026-04-21 21:38:35.879 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 21:38:35.994 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 21:38:40.054 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 20072 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 21:38:40.057 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 21:38:40.058 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 21:38:40.268 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 21:38:42.593 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 21:38:42.617 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:38:42.621 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 21:38:42.622 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 21:38:42.788 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2650 ms
+2026-04-21 21:38:43.294 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 21:38:43.710 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 21:38:43.891 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 21:38:44.308 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 21:38:44.353 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:38:44.373 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 21:38:44.380 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 5.086 seconds (process running for 5.91)
+2026-04-21 21:38:44.903 [RMI TCP Connection(1)-172.19.23.52] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 21:38:44.904 [RMI TCP Connection(1)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 21:38:44.907 [RMI TCP Connection(1)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-04-21 21:38:49.857 [http-nio-0.0.0.0-9090-exec-7] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 21:38:51.415 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:38:52.564 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:39:21.296 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:39:22.971 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:39:49.549 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:39:50.807 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:39:51.849 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:40:30.389 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:45:43.104 [pool-2-thread-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Disconnected - Session: mz1gay-1776692999599, IP: 127.0.0.1
+2026-04-21 21:46:18.019 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 21:46:18.148 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 21:46:22.416 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 20368 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 21:46:22.419 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 21:46:22.419 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 21:46:22.652 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 21:46:25.528 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 21:46:25.548 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:46:25.551 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 21:46:25.551 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 21:46:25.680 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3174 ms
+2026-04-21 21:46:26.195 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 21:46:26.648 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 21:46:26.897 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 21:46:27.400 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 21:46:27.462 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 21:46:27.484 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 21:46:27.495 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 5.966 seconds (process running for 6.881)
+2026-04-21 21:46:28.342 [RMI TCP Connection(7)-172.19.23.52] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 21:46:28.343 [RMI TCP Connection(7)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 21:46:28.346 [RMI TCP Connection(7)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 3 ms
+2026-04-21 21:46:41.287 [http-nio-0.0.0.0-9090-exec-9] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 21:46:42.621 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:46:52.092 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:48:01.414 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:49:55.682 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:55:26.023 [pool-2-thread-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Disconnected - Session: mz1gay-1776692999599, IP: 127.0.0.1
+2026-04-21 21:55:27.673 [http-nio-0.0.0.0-9090-exec-5] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 21:56:16.698 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 21:57:27.677 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:00:58.458 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:06:26.026 [pool-2-thread-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Disconnected - Session: mz1gay-1776692999599, IP: 127.0.0.1
+2026-04-21 22:07:01.384 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 22:07:01.509 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 22:07:05.706 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 7652 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 22:07:05.708 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 22:07:05.709 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 22:07:05.892 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 22:07:07.719 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 22:07:07.732 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 22:07:07.734 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 22:07:07.734 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 22:07:07.836 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2061 ms
+2026-04-21 22:07:08.234 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 22:07:08.670 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 22:07:08.901 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 22:07:09.474 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 22:07:09.531 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 22:07:09.556 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 22:07:09.567 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 4.523 seconds (process running for 5.319)
+2026-04-21 22:07:09.838 [RMI TCP Connection(1)-172.19.23.52] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 22:07:09.838 [RMI TCP Connection(1)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 22:07:09.839 [RMI TCP Connection(1)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-04-21 22:07:16.214 [http-nio-0.0.0.0-9090-exec-7] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 22:07:17.507 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:07:18.362 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:07:19.221 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:08:06.766 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:08:28.571 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:16:08.075 [pool-2-thread-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Disconnected - Session: mz1gay-1776692999599, IP: 127.0.0.1
+2026-04-21 22:19:38.560 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 22:19:38.683 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 22:19:42.650 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 28876 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 22:19:42.652 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 22:19:42.652 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 22:19:42.842 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 22:19:44.877 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 22:19:44.895 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 22:19:44.897 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 22:19:44.898 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 22:19:45.032 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2311 ms
+2026-04-21 22:19:45.538 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 22:19:46.134 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 22:19:46.454 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 22:19:47.146 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 22:19:47.224 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 22:19:47.271 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 22:19:47.354 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 5.491 seconds (process running for 6.303)
+2026-04-21 22:19:47.488 [http-nio-0.0.0.0-9090-exec-3] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 22:19:47.489 [http-nio-0.0.0.0-9090-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 22:19:47.492 [http-nio-0.0.0.0-9090-exec-3] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 22:19:47.637 [http-nio-0.0.0.0-9090-exec-3] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 22:19:47.799 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:19:48.124 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:21:34.129 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:21:56.596 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:21:57.851 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:22:14.070 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:23:27.056 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 22:30:46.171 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 22:30:46.267 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 22:30:49.926 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 26880 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 22:30:49.928 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 22:30:49.929 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 22:30:50.085 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 22:30:51.878 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 22:30:51.892 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 22:30:51.895 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 22:30:51.895 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 22:30:52.016 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2038 ms
+2026-04-21 22:30:52.437 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 22:30:52.897 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 22:30:53.152 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 22:30:53.686 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 22:30:53.751 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 22:30:53.776 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 22:30:53.787 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 4.53 seconds (process running for 5.213)
+2026-04-21 22:30:53.969 [RMI TCP Connection(1)-172.19.23.52] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 22:30:53.970 [RMI TCP Connection(1)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 22:30:53.973 [RMI TCP Connection(1)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 22:30:59.713 [http-nio-0.0.0.0-9090-exec-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 22:33:47.289 [http-nio-0.0.0.0-9090-exec-6] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 172.19.23.126, Hostname: 172.19.23.126, Device: Linux MOBILE, Browser: Chrome, Session: k0s71z-1776791015984
+2026-04-21 22:41:52.274 [pool-2-thread-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Disconnected - Session: k0s71z-1776791015984, IP: 172.19.23.126
+2026-04-21 22:58:52.873 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 22:58:52.990 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 22:58:57.177 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 41640 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 22:58:57.181 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 22:58:57.184 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 22:58:57.523 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 22:59:00.169 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 22:59:00.181 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 22:59:00.185 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 22:59:00.185 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 22:59:00.260 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2955 ms
+2026-04-21 22:59:00.587 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 22:59:00.982 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 22:59:01.241 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 22:59:01.800 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 22:59:01.870 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 22:59:01.898 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 22:59:01.911 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 5.839 seconds (process running for 6.702)
+2026-04-21 22:59:02.229 [RMI TCP Connection(6)-172.19.23.52] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 22:59:02.229 [RMI TCP Connection(6)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 22:59:02.232 [RMI TCP Connection(6)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 22:59:03.123 [http-nio-0.0.0.0-9090-exec-10] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 23:02:14.439 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 23:02:19.280 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 23:19:38.222 [http-nio-0.0.0.0-9090-exec-1] ERROR o.v.n.e.GlobalExceptionHandler - Unhandled exception
+java.lang.NegativeArraySizeException: -1589513582
+	at org.vng.networkdominator.service.impl.StreamingServiceImpl.streamFile(StreamingServiceImpl.kt:61)
+	at org.vng.networkdominator.controller.MediaController.streamMedia(MediaController.kt:27)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at kotlin.reflect.jvm.internal.calls.CallerImpl$Method.callMethod(CallerImpl.kt:97)
+	at kotlin.reflect.jvm.internal.calls.CallerImpl$Method$Instance.call(CallerImpl.kt:113)
+	at kotlin.reflect.jvm.internal.KCallableImpl.callDefaultMethod$kotlin_reflection(KCallableImpl.kt:250)
+	at kotlin.reflect.jvm.internal.KCallableImpl.callBy(KCallableImpl.kt:155)
+	at org.springframework.web.method.support.InvocableHandlerMethod$KotlinDelegate.invokeFunction(InvocableHandlerMethod.java:330)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:250)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:493)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:354)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:86)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:132)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.www.BasicAuthenticationFilter.doFilterInternal(BasicAuthenticationFilter.java:198)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:337)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:228)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-21 23:19:53.510 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 23:20:09.407 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 23:20:09.424 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 23:20:09.477 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 23:20:10.958 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 23:20:21.062 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 23:20:54.874 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-21 23:26:00.454 [pool-2-thread-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Disconnected - Session: mz1gay-1776692999599, IP: 127.0.0.1
+2026-04-21 23:31:31.044 [http-nio-0.0.0.0-9090-exec-8] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 23:37:49.783 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 23:37:49.943 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 23:37:54.390 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 25904 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 23:37:54.393 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 23:37:54.394 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 23:37:54.587 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 23:37:56.647 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 23:37:56.663 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 23:37:56.665 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 23:37:56.666 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 23:37:56.797 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2340 ms
+2026-04-21 23:37:57.509 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 23:37:58.094 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 23:37:58.392 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 23:37:59.009 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 23:37:59.086 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 23:37:59.115 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 23:37:59.126 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 5.485 seconds (process running for 6.302)
+2026-04-21 23:37:59.283 [http-nio-0.0.0.0-9090-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 23:37:59.284 [http-nio-0.0.0.0-9090-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 23:37:59.286 [http-nio-0.0.0.0-9090-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 23:38:00.125 [http-nio-0.0.0.0-9090-exec-10] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 23:41:57.212 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 23:41:57.343 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 23:42:01.004 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 12732 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 23:42:01.007 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 23:42:01.008 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 23:42:01.217 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 23:42:03.076 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 23:42:03.090 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 23:42:03.092 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 23:42:03.093 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 23:42:03.194 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 2114 ms
+2026-04-21 23:42:03.553 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 23:42:03.974 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 23:42:04.190 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 23:42:04.703 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 23:42:04.755 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 23:42:04.779 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 23:42:04.791 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 4.595 seconds (process running for 5.439)
+2026-04-21 23:42:05.231 [RMI TCP Connection(6)-172.19.23.52] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 23:42:05.231 [RMI TCP Connection(6)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 23:42:05.233 [RMI TCP Connection(6)-172.19.23.52] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 23:42:14.523 [http-nio-0.0.0.0-9090-exec-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599
+2026-04-21 23:47:35.022 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-21 23:47:35.188 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-04-21 23:47:38.816 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 37412 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-21 23:47:38.819 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-21 23:47:38.820 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-21 23:47:39.008 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-21 23:47:40.720 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-21 23:47:40.733 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 23:47:40.735 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-21 23:47:40.735 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-21 23:47:40.832 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1947 ms
+2026-04-21 23:47:41.193 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 152 entries
+2026-04-21 23:47:41.543 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-21 23:47:41.726 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-21 23:47:42.130 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-21 23:47:42.177 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-21 23:47:42.198 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-21 23:47:42.206 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 4.073 seconds (process running for 4.84)
+2026-04-21 23:47:42.517 [http-nio-0.0.0.0-9090-exec-1] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-21 23:47:42.518 [http-nio-0.0.0.0-9090-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-21 23:47:42.520 [http-nio-0.0.0.0-9090-exec-1] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 2 ms
+2026-04-21 23:47:42.604 [http-nio-0.0.0.0-9090-exec-1] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Windows DESKTOP, Browser: Chrome, Session: mz1gay-1776692999599

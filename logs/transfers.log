@@ -1,0 +1,11 @@
+2026-04-26 15:55:19.061 [http-nio-0.0.0.0-9090-exec-5] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: 5bbscc-1777199093505, File: Fight Club.mkv, Bytes: 1.48 GB, Duration: 0ms
+2026-04-26 15:55:19.114 [http-nio-0.0.0.0-9090-exec-2] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: 5bbscc-1777199093505, File: Fight Club.mkv, Bytes: 8.84 KB, Duration: 0ms
+2026-04-26 15:55:24.969 [http-nio-0.0.0.0-9090-exec-6] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: 5bbscc-1777199093505, File: Fight Club.mkv, Bytes: 104.84 KB, Duration: 0ms
+2026-04-26 15:55:26.120 [http-nio-0.0.0.0-9090-exec-3] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: 5bbscc-1777199093505, File: Fight Club.mkv, Bytes: 1.48 GB, Duration: 0ms
+2026-04-26 15:55:28.894 [http-nio-0.0.0.0-9090-exec-8] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: 5bbscc-1777199093505, File: Fight Club.mkv, Bytes: 1.48 GB, Duration: 0ms
+2026-04-26 15:57:52.990 [http-nio-0.0.0.0-9090-exec-9] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: 5bbscc-1777199093505, File: The Nice Guys.mkv, Bytes: 1.68 GB, Duration: 0ms
+2026-04-26 15:57:53.017 [http-nio-0.0.0.0-9090-exec-3] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: 5bbscc-1777199093505, File: The Nice Guys.mkv, Bytes: 17.17 KB, Duration: 0ms
+2026-04-26 15:57:57.045 [http-nio-0.0.0.0-9090-exec-1] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: 5bbscc-1777199093505, File: The Nice Guys.mkv, Bytes: 145.17 KB, Duration: 0ms
+2026-04-26 15:58:07.921 [http-nio-0.0.0.0-9090-exec-8] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: 5bbscc-1777199093505, File: The Nice Guys.mkv, Bytes: 1.68 GB, Duration: 0ms
+2026-04-26 15:58:09.172 [http-nio-0.0.0.0-9090-exec-4] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: 5bbscc-1777199093505, File: The Nice Guys.mkv, Bytes: 1.67 GB, Duration: 0ms
+2026-04-26 15:58:09.268 [http-nio-0.0.0.0-9090-exec-7] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: 5bbscc-1777199093505, File: The Nice Guys.mkv, Bytes: 1.66 GB, Duration: 0ms

@@ -1,0 +1,5 @@
+2026-04-22 00:32:24.506 [http-nio-0.0.0.0-9090-exec-6] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: S01E06 Sacred Games.mkv, Bytes: 270.93 MB, Duration: 0ms
+2026-04-22 00:32:24.627 [http-nio-0.0.0.0-9090-exec-7] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: S01E06 Sacred Games.mkv, Bytes: 28.56 KB, Duration: 0ms
+2026-04-22 00:33:11.260 [http-nio-0.0.0.0-9090-exec-2] INFO  o.v.n.service.TransferLogger - File Upload - Device: 127.0.0.1, File: admin.css, Size: 3.30 KB, Duration: 6ms
+2026-04-22 21:02:09.927 [http-nio-0.0.0.0-9090-exec-8] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: Amplifier.mp3, Bytes: 3.50 MB, Duration: 0ms
+2026-04-22 21:02:13.120 [http-nio-0.0.0.0-9090-exec-10] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: Amplifier.mp3, Bytes: 2.44 MB, Duration: 0ms

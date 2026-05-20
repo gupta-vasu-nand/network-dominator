@@ -1,0 +1,661 @@
+2026-04-26 15:54:33.529 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Starting NetworkDominatorApplicationKt using Java 17.0.12 with PID 3520 (C:\Projects\Main\system\network-dominator\backend\network-dominator\build\classes\kotlin\main started by Vasu in C:\Projects\Main\system\network-dominator\backend\network-dominator)
+2026-04-26 15:54:33.534 [main] DEBUG o.v.n.NetworkDominatorApplicationKt - Running with Spring Boot v4.0.5, Spring v7.0.6
+2026-04-26 15:54:33.536 [main] INFO  o.v.n.NetworkDominatorApplicationKt - No active profile set, falling back to 1 default profile: "default"
+2026-04-26 15:54:33.842 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-04-26 15:54:37.227 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 9090 (http)
+2026-04-26 15:54:37.251 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-26 15:54:37.255 [main] INFO  o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-04-26 15:54:37.256 [main] INFO  o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.20]
+2026-04-26 15:54:37.390 [main] INFO  o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 3750 ms
+2026-04-26 15:54:37.673 [main] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device tracking service initialized
+2026-04-26 15:54:37.964 [main] INFO  o.v.n.service.impl.SearchServiceImpl - Search index rebuilt with 157 entries
+2026-04-26 15:54:38.564 [main] INFO  o.s.s.c.a.a.c.InitializeUserDetailsBeanManagerConfigurer$InitializeUserDetailsManagerConfigurer - Global AuthenticationManager configured with UserDetailsService bean with name userDetailsService
+2026-04-26 15:54:38.920 [main] INFO  o.s.b.w.a.WelcomePageHandlerMapping - Adding welcome page: class path resource [static/index.html]
+2026-04-26 15:54:39.682 [main] INFO  o.s.b.a.e.web.EndpointLinksResolver - Exposing 1 endpoint beneath base path '/actuator'
+2026-04-26 15:54:39.752 [main] INFO  o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-0.0.0.0-9090"]
+2026-04-26 15:54:39.781 [main] INFO  o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 9090 (http) with context path '/'
+2026-04-26 15:54:39.796 [main] INFO  o.v.n.NetworkDominatorApplicationKt - Started NetworkDominatorApplicationKt in 7.399 seconds (process running for 8.968)
+2026-04-26 15:54:40.306 [RMI TCP Connection(4)-10.253.121.16] INFO  o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-26 15:54:40.306 [RMI TCP Connection(4)-10.253.121.16] INFO  o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-04-26 15:54:40.310 [RMI TCP Connection(4)-10.253.121.16] INFO  o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms
+2026-04-26 15:54:54.124 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:54:54.125 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/contents
+2026-04-26 15:54:54.146 [http-nio-0.0.0.0-9090-exec-8] INFO  o.v.n.s.i.DeviceTrackingServiceImpl - Device Connected - IP: 127.0.0.1, Hostname: kubernetes.docker.internal, Device: Desktop, Browser: Chrome, OS: Windows 10/11, Session: 5bbscc-1777199093505
+2026-04-26 15:54:54.385 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:54:54.385 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/tree
+2026-04-26 15:54:54.467 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:54:54.467 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/system/info
+2026-04-26 15:54:54.517 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:54:54.518 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/contents
+2026-04-26 15:54:54.579 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:54:54.579 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/active
+2026-04-26 15:54:54.598 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.controller.DeviceController - Getting active devices
+2026-04-26 15:54:54.608 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active devices count: 1
+2026-04-26 15:54:54.610 [http-nio-0.0.0.0-9090-exec-5] INFO  o.v.n.controller.DeviceController - Returning 1 active devices
+2026-04-26 15:55:04.590 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:04.592 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/active
+2026-04-26 15:55:04.595 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.controller.DeviceController - Getting active devices
+2026-04-26 15:55:04.595 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active devices count: 1
+2026-04-26 15:55:04.595 [http-nio-0.0.0.0-9090-exec-2] INFO  o.v.n.controller.DeviceController - Returning 1 active devices
+2026-04-26 15:55:13.356 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:13.357 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/contents
+2026-04-26 15:55:13.438 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:13.439 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:55:13.471 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:13.472 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:55:13.565 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:55:19.106 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:19.107 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:55:19.139 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-26 15:55:23.065 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:23.067 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:55:24.642 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:24.643 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:55:24.660 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=stream, filePath=Fight Club.mkv, progress=0, currentTime=14.653669, duration=8348.382}
+2026-04-26 15:55:24.963 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:24.964 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:55:25.009 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:25.010 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:55:26.130 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-26 15:55:29.282 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:29.283 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:55:29.283 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:29.284 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:55:29.296 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:55:29.296 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:55:34.723 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:34.723 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:55:34.726 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=stream, filePath=Fight Club.mkv, progress=1, currentTime=119.849885, duration=8348.382}
+2026-04-26 15:55:37.693 [pool-2-thread-1] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active sessions after cleanup: 1
+2026-04-26 15:55:39.696 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:39.697 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:55:39.700 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=stream, filePath=Fight Club.mkv, progress=1, currentTime=124.822566, duration=8348.382}
+2026-04-26 15:55:44.728 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:44.728 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:55:44.743 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=stream, filePath=Fight Club.mkv, progress=2, currentTime=129.851748, duration=8348.382}
+2026-04-26 15:55:49.703 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:49.703 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:55:49.707 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=stream, filePath=Fight Club.mkv, progress=2, currentTime=134.822585, duration=8348.382}
+2026-04-26 15:55:54.698 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:54.699 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:55:54.704 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=stream, filePath=Fight Club.mkv, progress=2, currentTime=139.823567, duration=8348.382}
+2026-04-26 15:55:59.214 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:59.215 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:55:59.214 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:55:59.215 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:55:59.228 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:55:59.228 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:56:07.372 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:07.372 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:56:07.384 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:56:07.421 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-26 15:56:08.356 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:08.356 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/contents
+2026-04-26 15:56:08.436 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:08.436 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/tree
+2026-04-26 15:56:08.495 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:08.495 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/system/info
+2026-04-26 15:56:08.516 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:08.517 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/contents
+2026-04-26 15:56:08.574 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:08.574 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/active
+2026-04-26 15:56:08.575 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.controller.DeviceController - Getting active devices
+2026-04-26 15:56:08.575 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active devices count: 1
+2026-04-26 15:56:08.575 [http-nio-0.0.0.0-9090-exec-2] INFO  o.v.n.controller.DeviceController - Returning 1 active devices
+2026-04-26 15:56:18.583 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:18.584 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/active
+2026-04-26 15:56:18.594 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.controller.DeviceController - Getting active devices
+2026-04-26 15:56:18.594 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active devices count: 1
+2026-04-26 15:56:18.595 [http-nio-0.0.0.0-9090-exec-1] INFO  o.v.n.controller.DeviceController - Returning 1 active devices
+2026-04-26 15:56:20.665 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:20.666 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/contents
+2026-04-26 15:56:28.582 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:28.582 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/active
+2026-04-26 15:56:28.586 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.controller.DeviceController - Getting active devices
+2026-04-26 15:56:28.586 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active devices count: 1
+2026-04-26 15:56:28.586 [http-nio-0.0.0.0-9090-exec-6] INFO  o.v.n.controller.DeviceController - Returning 1 active devices
+2026-04-26 15:56:37.675 [pool-2-thread-1] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active sessions after cleanup: 1
+2026-04-26 15:56:38.579 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:38.579 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:38.579 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/system/info
+2026-04-26 15:56:38.579 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/active
+2026-04-26 15:56:38.579 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:38.579 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/tree
+2026-04-26 15:56:38.590 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.controller.DeviceController - Getting active devices
+2026-04-26 15:56:38.591 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active devices count: 1
+2026-04-26 15:56:38.591 [http-nio-0.0.0.0-9090-exec-9] INFO  o.v.n.controller.DeviceController - Returning 1 active devices
+2026-04-26 15:56:38.619 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:38.620 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/contents
+2026-04-26 15:56:41.761 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:41.761 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/auth/login
+2026-04-26 15:56:42.583 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:42.584 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/files/Audio/Capstone%20I%20Lab%20Report%20Arnav.pdf/metadata
+2026-04-26 15:56:42.594 [http-nio-0.0.0.0-9090-exec-5] ERROR o.v.n.e.GlobalExceptionHandler - Unhandled exception
+org.springframework.web.servlet.resource.NoResourceFoundException: No static resource api/files/Audio/Capstone%20I%20Lab%20Report%20Arnav.pdf/metadata for request '/api/files/Audio/Capstone%20I%20Lab%20Report%20Arnav.pdf/metadata'.
+	at org.springframework.web.servlet.resource.ResourceHttpRequestHandler.handleRequest(ResourceHttpRequestHandler.java:527)
+	at org.springframework.web.servlet.mvc.HttpRequestHandlerAdapter.handle(HttpRequestHandlerAdapter.java:50)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:493)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:354)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:86)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:132)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.www.BasicAuthenticationFilter.doFilterInternal(BasicAuthenticationFilter.java:247)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:337)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:228)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+2026-04-26 15:56:45.367 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:45.367 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/contents
+2026-04-26 15:56:45.403 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:45.403 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:56:45.406 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:56:45.410 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:45.411 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:56:45.415 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:56:45.419 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:45.419 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:56:48.763 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:48.764 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:56:48.768 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:56:49.364 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:49.364 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/contents
+2026-04-26 15:56:49.426 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:49.427 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/tree
+2026-04-26 15:56:49.482 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:49.483 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/system/info
+2026-04-26 15:56:49.507 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:49.507 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/contents
+2026-04-26 15:56:49.562 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:49.563 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/active
+2026-04-26 15:56:49.565 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.controller.DeviceController - Getting active devices
+2026-04-26 15:56:49.565 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active devices count: 1
+2026-04-26 15:56:49.566 [http-nio-0.0.0.0-9090-exec-4] INFO  o.v.n.controller.DeviceController - Returning 1 active devices
+2026-04-26 15:56:59.578 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:56:59.578 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/active
+2026-04-26 15:56:59.590 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.controller.DeviceController - Getting active devices
+2026-04-26 15:56:59.590 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active devices count: 1
+2026-04-26 15:56:59.591 [http-nio-0.0.0.0-9090-exec-10] INFO  o.v.n.controller.DeviceController - Returning 1 active devices
+2026-04-26 15:57:09.563 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:09.564 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/active
+2026-04-26 15:57:09.572 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.controller.DeviceController - Getting active devices
+2026-04-26 15:57:09.574 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active devices count: 1
+2026-04-26 15:57:09.574 [http-nio-0.0.0.0-9090-exec-8] INFO  o.v.n.controller.DeviceController - Returning 1 active devices
+2026-04-26 15:57:19.566 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:19.567 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/tree
+2026-04-26 15:57:19.566 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:19.567 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/system/info
+2026-04-26 15:57:19.566 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:19.567 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/active
+2026-04-26 15:57:19.568 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.controller.DeviceController - Getting active devices
+2026-04-26 15:57:19.568 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active devices count: 1
+2026-04-26 15:57:19.568 [http-nio-0.0.0.0-9090-exec-5] INFO  o.v.n.controller.DeviceController - Returning 1 active devices
+2026-04-26 15:57:19.598 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:19.598 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/contents
+2026-04-26 15:57:29.569 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:29.569 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/active
+2026-04-26 15:57:29.579 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.controller.DeviceController - Getting active devices
+2026-04-26 15:57:29.579 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active devices count: 1
+2026-04-26 15:57:29.579 [http-nio-0.0.0.0-9090-exec-9] INFO  o.v.n.controller.DeviceController - Returning 1 active devices
+2026-04-26 15:57:37.687 [pool-2-thread-1] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active sessions after cleanup: 1
+2026-04-26 15:57:39.568 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:39.569 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/active
+2026-04-26 15:57:39.573 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.controller.DeviceController - Getting active devices
+2026-04-26 15:57:39.573 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active devices count: 1
+2026-04-26 15:57:39.573 [http-nio-0.0.0.0-9090-exec-3] INFO  o.v.n.controller.DeviceController - Returning 1 active devices
+2026-04-26 15:57:46.722 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:46.722 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/folders/contents
+2026-04-26 15:57:46.782 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:46.782 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:57:46.787 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:57:46.805 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:46.806 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:57:53.001 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-26 15:57:53.009 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:53.009 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:57:57.036 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:57.036 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:57:57.076 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:57.077 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:57:58.779 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:58.779 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:57:58.811 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:58.811 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:57:58.816 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=stream, filePath=The Nice Guys.mkv, progress=0, currentTime=33.190666, duration=6957.117}
+2026-04-26 15:57:59.198 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:59.199 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:57:59.549 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:59.550 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:57:59.949 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:57:59.949 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/stream
+2026-04-26 15:58:00.029 [http-nio-0.0.0.0-9090-exec-10] ERROR o.v.n.e.GlobalExceptionHandler - Unhandled exception
+jakarta.servlet.ServletException: Handler dispatch failed: java.lang.OutOfMemoryError: Java heap space
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:978)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:493)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:354)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:86)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:132)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.www.BasicAuthenticationFilter.doFilterInternal(BasicAuthenticationFilter.java:198)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:337)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:228)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: java.lang.OutOfMemoryError: Java heap space
+	at org.vng.networkdominator.service.impl.StreamingServiceImpl.streamFile(StreamingServiceImpl.kt:61)
+	at org.vng.networkdominator.controller.MediaController.streamMedia(MediaController.kt:27)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at kotlin.reflect.jvm.internal.calls.CallerImpl$Method.callMethod(CallerImpl.kt:97)
+	at kotlin.reflect.jvm.internal.calls.CallerImpl$Method$Instance.call(CallerImpl.kt:113)
+	at kotlin.reflect.jvm.internal.KCallableImpl.callDefaultMethod$kotlin_reflection(KCallableImpl.kt:250)
+	at kotlin.reflect.jvm.internal.KCallableImpl.callBy(KCallableImpl.kt:155)
+	at org.springframework.web.method.support.InvocableHandlerMethod$KotlinDelegate.invokeFunction(InvocableHandlerMethod.java:330)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:250)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$$Lambda$1513/0x000001eee07932b0.doFilter(Unknown Source)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:493)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation$$Lambda$1532/0x000001eee079db10.doFilter(Unknown Source)
+2026-04-26 15:58:00.248 [http-nio-0.0.0.0-9090-exec-6] ERROR o.v.n.e.GlobalExceptionHandler - Unhandled exception
+jakarta.servlet.ServletException: Handler dispatch failed: java.lang.OutOfMemoryError: Java heap space
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:978)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:493)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:354)
+	at org.springframework.security.web.ObservationFilterChainDecorator.lambda$wrapSecured$0(ObservationFilterChainDecorator.java:86)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:132)
+	at org.springframework.security.web.access.intercept.AuthorizationFilter.doFilter(AuthorizationFilter.java:101)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:126)
+	at org.springframework.security.web.access.ExceptionTranslationFilter.doFilter(ExceptionTranslationFilter.java:120)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:132)
+	at org.springframework.security.web.session.SessionManagementFilter.doFilter(SessionManagementFilter.java:86)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.AnonymousAuthenticationFilter.doFilter(AnonymousAuthenticationFilter.java:100)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter.doFilter(SecurityContextHolderAwareRequestFilter.java:181)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.savedrequest.RequestCacheAwareFilter.doFilter(RequestCacheAwareFilter.java:63)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.www.BasicAuthenticationFilter.doFilterInternal(BasicAuthenticationFilter.java:198)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:110)
+	at org.springframework.security.web.authentication.logout.LogoutFilter.doFilter(LogoutFilter.java:96)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.header.HeaderWriterFilter.doHeadersAfter(HeaderWriterFilter.java:90)
+	at org.springframework.security.web.header.HeaderWriterFilter.doFilterInternal(HeaderWriterFilter.java:75)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:82)
+	at org.springframework.security.web.context.SecurityContextHolderFilter.doFilter(SecurityContextHolderFilter.java:69)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter.doFilterInternal(WebAsyncManagerIntegrationFilter.java:62)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:231)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.session.DisableEncodeUrlFilter.doFilterInternal(DisableEncodeUrlFilter.java:42)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.wrapFilter(ObservationFilterChainDecorator.java:244)
+	at org.springframework.security.web.ObservationFilterChainDecorator$AroundFilterObservation$SimpleAroundFilterObservation.lambda$wrap$0(ObservationFilterChainDecorator.java:337)
+	at org.springframework.security.web.ObservationFilterChainDecorator$ObservationFilter.doFilter(ObservationFilterChainDecorator.java:228)
+	at org.springframework.security.web.ObservationFilterChainDecorator$VirtualFilterChain.doFilter(ObservationFilterChainDecorator.java:141)
+	at org.springframework.security.web.FilterChainProxy.doFilterInternal(FilterChainProxy.java:237)
+	at org.springframework.security.web.FilterChainProxy.doFilter(FilterChainProxy.java:195)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.ServletRequestPathFilter.doFilter(ServletRequestPathFilter.java:52)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:113)
+	at org.springframework.web.filter.CompositeFilter.doFilter(CompositeFilter.java:74)
+	at org.springframework.security.config.annotation.web.configuration.WebSecurityConfiguration$CompositeFilterChainProxy.doFilter(WebSecurityConfiguration.java:317)
+	at org.springframework.web.filter.DelegatingFilterProxy.invokeDelegate(DelegatingFilterProxy.java:355)
+	at org.springframework.web.filter.DelegatingFilterProxy.doFilter(DelegatingFilterProxy.java:272)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.ServerHttpObservationFilter.doFilterInternal(ServerHttpObservationFilter.java:110)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:199)
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165)
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:77)
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:492)
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:113)
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:83)
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:72)
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:341)
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:397)
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63)
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903)
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1779)
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:946)
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:480)
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:57)
+	at java.base/java.lang.Thread.run(Thread.java:842)
+Caused by: java.lang.OutOfMemoryError: Java heap space
+	at org.vng.networkdominator.service.impl.StreamingServiceImpl.streamFile(StreamingServiceImpl.kt:61)
+	at org.vng.networkdominator.controller.MediaController.streamMedia(MediaController.kt:27)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at kotlin.reflect.jvm.internal.calls.CallerImpl$Method.callMethod(CallerImpl.kt:97)
+	at kotlin.reflect.jvm.internal.calls.CallerImpl$Method$Instance.call(CallerImpl.kt:113)
+	at kotlin.reflect.jvm.internal.KCallableImpl.callDefaultMethod$kotlin_reflection(KCallableImpl.kt:250)
+	at kotlin.reflect.jvm.internal.KCallableImpl.callBy(KCallableImpl.kt:155)
+	at org.springframework.web.method.support.InvocableHandlerMethod$KotlinDelegate.invokeFunction(InvocableHandlerMethod.java:330)
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:250)
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:184)
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:117)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:934)
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:853)
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:86)
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:963)
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:866)
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1000)
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:892)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:622)
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:874)
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:710)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:128)
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:53)
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:107)
+	at org.springframework.web.filter.CompositeFilter$VirtualFilterChain.doFilter(CompositeFilter.java:108)
+	at org.springframework.security.web.FilterChainProxy.lambda$doFilterInternal$3(FilterChainProxy.java:235)
+	at org.springframework.security.web.FilterChainProxy$$Lambda$1513/0x000001eee07932b0.doFilter(Unknown Source)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation.lambda$wrap$1(ObservationFilterChainDecorator.java:493)
+	at org.springframework.security.web.ObservationFilterChainDecorator$FilterObservation$SimpleFilterObservation$$Lambda$1532/0x000001eee079db10.doFilter(Unknown Source)
+2026-04-26 15:58:00.433 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:58:00.435 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:58:00.433 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:58:00.437 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:58:00.484 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:58:00.486 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:58:03.168 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:58:03.168 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:58:03.168 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:58:03.168 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:58:03.181 [http-nio-0.0.0.0-9090-exec-3] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:58:03.181 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:58:07.927 [http-nio-0.0.0.0-9090-exec-8] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-26 15:58:09.177 [http-nio-0.0.0.0-9090-exec-4] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-26 15:58:09.271 [http-nio-0.0.0.0-9090-exec-7] DEBUG o.v.n.e.GlobalExceptionHandler - Async request not usable: ServletOutputStream failed to write: java.io.IOException: An established connection was aborted by the software in your host machine
+2026-04-26 15:58:10.236 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:58:10.236 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:58:10.241 [http-nio-0.0.0.0-9090-exec-5] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=stream, filePath=The Nice Guys.mkv, progress=2, currentTime=153.190666, duration=6957.117}
+2026-04-26 15:58:15.226 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:58:15.227 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:58:15.231 [http-nio-0.0.0.0-9090-exec-10] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=stream, filePath=The Nice Guys.mkv, progress=2, currentTime=153.190666, duration=6957.117}
+2026-04-26 15:58:20.239 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:58:20.240 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:58:20.243 [http-nio-0.0.0.0-9090-exec-6] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=stream, filePath=The Nice Guys.mkv, progress=2, currentTime=153.190666, duration=6957.117}
+2026-04-26 15:58:25.235 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:58:25.235 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:58:25.239 [http-nio-0.0.0.0-9090-exec-9] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=stream, filePath=The Nice Guys.mkv, progress=2, currentTime=153.190666, duration=6957.117}
+2026-04-26 15:58:30.225 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:58:30.227 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:58:30.230 [http-nio-0.0.0.0-9090-exec-2] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=stream, filePath=The Nice Guys.mkv, progress=2, currentTime=153.190666, duration=6957.117}
+2026-04-26 15:58:31.267 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.util.DeviceUtils - Using remote address: 127.0.0.1
+2026-04-26 15:58:31.267 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.c.DeviceTrackingInterceptor - Request from IP: 127.0.0.1, Session: 5bbscc-1777199093505, Path: /api/devices/heartbeat
+2026-04-26 15:58:31.271 [http-nio-0.0.0.0-9090-exec-1] DEBUG o.v.n.controller.DeviceController - Received heartbeat: {operation=idle, filePath=null, progress=0, currentTime=0, duration=0}
+2026-04-26 15:58:37.675 [pool-2-thread-1] DEBUG o.v.n.s.i.DeviceTrackingServiceImpl - Active sessions after cleanup: 1
+2026-04-26 15:58:41.565 [SpringApplicationShutdownHook] INFO  o.s.boot.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-04-26 15:58:41.808 [tomcat-shutdown] INFO  o.s.boot.tomcat.GracefulShutdown - Graceful shutdown complete

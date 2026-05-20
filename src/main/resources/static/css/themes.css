@@ -1,0 +1,46 @@
+:root {
+    --primary: #f97316;
+    --primary-hover: #ea580c;
+    --gradient-primary: linear-gradient(135deg, #f97316 0%, #ef4444 100%);
+    --success: #10b981;
+    --danger: #ef4444;
+    --warning: #f59e0b;
+    --bg-main: #f8fafc;
+    --bg-secondary: #f1f5f9;
+    --surface: rgba(255, 255, 255, 0.9);
+    --surface-solid: #ffffff;
+    --surface-hover: #f8fafc;
+    --text-main: #0f172a;
+    --text-muted: #64748b;
+    --border: #e2e8f0;
+    --input-bg: #f8fafc;
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05), 0 2px 4px -1px rgb(0 0 0 / 0.03);
+    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.08), 0 4px 6px -2px rgb(0 0 0 / 0.04);
+    --shadow-glow: 0 8px 16px rgba(249, 115, 22, 0.2);
+    --radius-md: 14px;
+    --radius-lg: 20px;
+    
+    /* Category Specific Colors */
+    --folder-color: #f97316;      /* Orange */
+    --video-color: #ef4444;       /* Crimson Red */
+    --audio-color: #20c997;       /* Coral-Green */
+    --image-color: #ec4899;       /* Pink */
+    --doc-color: #4169e1;         /* Royal Blue */
+    --code-color: #06b6d4;        /* Cyan */
+    --other-color: #64748b;       /* Slate */
+}
+
+body.dark-theme {
+    --bg-main: #000000;
+    --bg-secondary: #0a0a0a;
+    --surface: rgba(17, 17, 17, 0.9);
+    --surface-solid: #111111;
+    --surface-hover: #1a1a1a;
+    --text-main: #f8fafc;
+    --text-muted: #94a3b8;
+    --border: #222222;
+    --input-bg: #000000;
+    --shadow: 0 4px 6px -1px rgb(0 0 0 / 0.5);
+    --shadow-lg: 0 10px 25px -3px rgb(0 0 0 / 0.7);
+    --shadow-glow: 0 8px 16px rgba(249, 115, 22, 0.3);
+}

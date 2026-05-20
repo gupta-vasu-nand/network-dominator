@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Network Dominator</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23f97316'/%3E%3Cstop offset='100%25' style='stop-color:%23ef4444'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='48' fill='url(%23grad)' stroke='%23ffffff' stroke-width='2'/%3E%3Crect x='28' y='28' width='38' height='28' rx='4' fill='none' stroke='%23ffffff' stroke-width='3'/%3E%3C/svg%3E">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+    <div class="login-container">
+        <div class="login-card">
+            <h1><i data-lucide="server"></i> Network Dominator</h1>
+            <p>Administrator Login</p>
+            <form onsubmit="handleLogin(event)">
+                <input type="password" id="password" placeholder="Password" autocomplete="current-password" required>
+                <button type="submit"><i data-lucide="log-in"></i> Login</button>
+                <div class="login-error" id="loginError"></div>
+            </form>
+            <a href="index.html" class="back-link"><i data-lucide="arrow-left"
+                    style="width:14px;height:14px;vertical-align:middle;"></i> Back to File Manager</a>
+        </div>
+    </div>
+    <script src="js/utils.js"></script>
+    <script>
+        function initTheme() { const savedTheme = localStorage.getItem('theme'); if (savedTheme === 'dark') document.body.classList.add('dark-theme'); }
+        async function handleLogin(event) {
+            event.preventDefault();
+            const password = document.getElementById('password').value;
+            const errorEl = document.getElementById('loginError');
+            const currentUrl = new URL(window.location.href);
+            const baseUrl = `${currentUrl.protocol}//${currentUrl.hostname}:${currentUrl.port || '9090'}`;
+            try {
+                const response = await fetch(`${baseUrl}/api/auth/login`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ password }) });
+                const result = await response.json();
+                if (result.success) {
+                    localStorage.setItem('adminAuthenticated', 'true');
+                    localStorage.setItem('adminCredentials', btoa(`admin:${password}`));
+                    window.location.href = 'index.html';
+                } else { errorEl.textContent = 'Invalid password'; document.getElementById('password').value = ''; }
+            } catch (error) { errorEl.textContent = 'Connection failed. Check server status.'; }
+        }
+        initTheme(); lucide.createIcons();
+    </script>
+</body>
+
+</html>

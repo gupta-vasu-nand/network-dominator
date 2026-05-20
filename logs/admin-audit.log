@@ -1,0 +1,3 @@
+2026-04-22 00:30:29.592 [http-nio-0.0.0.0-9090-exec-5] INFO  o.v.n.service.AdminAuditLogger - Admin Action - User: admin, Operation: COPY, Path: Amplifier.mp3 -> audio/Amplifier.mp3, Result: SUCCESS, IP: 127.0.0.1
+2026-04-22 00:33:11.261 [http-nio-0.0.0.0-9090-exec-2] INFO  o.v.n.service.AdminAuditLogger - Admin Action - User: admin, Operation: UPLOAD, Path: /, Result: SUCCESS, IP: 127.0.0.1
+2026-04-22 00:33:47.255 [http-nio-0.0.0.0-9090-exec-6] INFO  o.v.n.service.AdminAuditLogger - Admin Action - User: admin, Operation: DELETE, Path: admin.css, Result: SUCCESS, IP: 127.0.0.1

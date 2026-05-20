@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Network Dominator - File Manager</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='grad' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' style='stop-color:%23f97316'/%3E%3Cstop offset='100%25' style='stop-color:%23ef4444'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='50' cy='50' r='48' fill='url(%23grad)' stroke='%23ffffff' stroke-width='2'/%3E%3Crect x='28' y='28' width='38' height='28' rx='4' fill='none' stroke='%23ffffff' stroke-width='3'/%3E%3Cline x1='35' y1='38' x2='58' y2='38' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round'/%3E%3Cline x1='35' y1='46' x2='50' y2='46' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round'/%3E%3Cpolygon points='65,65 75,70 65,75' fill='%23ffffff'/%3E%3C/svg%3E">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <div class="app">
+        <div class="mobile-overlay" id="mobileOverlay" onclick="toggleSidebar()"></div>
+
+        <div class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h1 class="sidebar-title">
+                    <i data-lucide="server"></i><span>Network Dominator</span>
+                </h1>
+                <div class="connection-panel">
+                    <input type="text" id="serverIp" placeholder="Server IP" value="localhost">
+                    <input type="number" id="serverPort" placeholder="Port" value="9090">
+                    <button onclick="connectToServer()">
+                        <i data-lucide="plug"></i> <span>Connect Server</span>
+                    </button>
+                    <button onclick="autoDetectIp()" class="secondary-btn">
+                        <i data-lucide="scan"></i> <span>Auto Detect</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="sidebar-scrollable">
+                <div class="stats-section">
+                    <div class="stats-title"><i data-lucide="folder"></i><span>Current Folder</span></div>
+                    <div class="stats-dashboard">
+                        <div class="stat-card">
+                            <div class="stat-label">Files</div>
+                            <div class="stat-value" id="folderFileCount"><i data-lucide="file"></i> -</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-label">Folders</div>
+                            <div class="stat-value" id="folderCount"><i data-lucide="folder"></i> -</div>
+                        </div>
+                        <div class="stat-card full-width">
+                            <div class="stat-label">Total Size</div>
+                            <div class="stat-value" id="folderTotalSize"><i data-lucide="hard-drive"></i> -</div>
+                        </div>
+                    </div>
+                    <div class="folder-actions">
+                        <button class="upload-btn create-folder-btn" onclick="showCreateFolderModal()">
+                            <i data-lucide="folder-plus"></i> New Folder
+                        </button>
+                    </div>
+                </div>
+
+                <div class="stats-section">
+                    <div class="stats-title"><i data-lucide="monitor"></i><span>Connected Devices</span></div>
+                    <div class="stats-dashboard">
+                        <div class="stat-card device-count-card full-width"
+                            onclick="window.location.href='device-info.html'">
+                            <div class="stat-label">Active Devices (Click for details)</div>
+                            <div class="stat-value" id="deviceCount"><i data-lucide="smartphone"></i> 0</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="category-buttons">
+                    <h4><i data-lucide="folder-tree"></i> Quick Access</h4>
+                    <div class="category-grid">
+                        <button class="category-btn" onclick="navigateTo('Videos')"><i data-lucide="video"></i>
+                            Videos</button>
+                        <button class="category-btn" onclick="navigateTo('Audio')"><i data-lucide="music"></i>
+                            Audio</button>
+                        <button class="category-btn" onclick="navigateTo('Images')"><i data-lucide="image"></i>
+                            Images</button>
+                        <button class="category-btn" onclick="navigateTo('Documents')"><i data-lucide="file-text"></i>
+                            Docs</button>
+                        <button class="category-btn" onclick="navigateTo('Code')"><i data-lucide="code"></i>
+                            Code</button>
+                        <button class="category-btn" onclick="navigateTo('Others')"><i data-lucide="file"></i>
+                            Others</button>
+                    </div>
+                </div>
+
+                <div class="stats-section">
+                    <div class="stats-title"><i data-lucide="server"></i><span>System Storage</span></div>
+                    <div class="stats-dashboard">
+                        <div class="stat-card full-width">
+                            <div class="stat-label">Used Space</div>
+                            <div class="stat-value" id="storageUsed"><i data-lucide="gauge"></i> -</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-label">Total Files</div>
+                            <div class="stat-value" id="globalFileCount"><i data-lucide="database"></i> -</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-label">Total Size</div>
+                            <div class="stat-value" id="globalTotalSize"><i data-lucide="hard-drive"></i> -</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="upload-area">
+                    <input type="file" id="uploadInput" multiple onchange="uploadFiles()">
+                    <button class="upload-btn" onclick="document.getElementById('uploadInput').click()">
+                        <i data-lucide="upload-cloud"></i> <span>Upload Files</span>
+                    </button>
+                </div>
+
+                <div class="folder-tree" id="folderTree">
+                    <div class="tree-item active" onclick="navigateTo('')">
+                        <i data-lucide="folder-root"></i> <span class="tree-label">Root Directory</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="toolbar">
+                <button class="menu-btn" onclick="toggleSidebar()" title="Toggle Sidebar (Ctrl+B)">
+                    <i data-lucide="menu"></i>
+                </button>
+
+                <div class="toolbar-brand" id="toolbarBrand">
+                    <i data-lucide="server"></i><span>Network Dominator</span>
+                </div>
+
+                <div class="search-container">
+                    <div class="search-box">
+                        <i data-lucide="search" class="lucide-search"></i>
+                        <input type="text" id="searchInput" placeholder="Search files..." oninput="handleSearch()"
+                            autocomplete="off">
+                    </div>
+                    <div class="search-suggestions" id="searchSuggestions"></div>
+                </div>
+
+                <div class="filter-buttons">
+                    <button class="filter-btn active" onclick="filterFiles('all')"><i data-lucide="grid"></i>
+                        All</button>
+                    <button class="filter-btn" onclick="filterFiles('video')"><i data-lucide="video"></i> Video</button>
+                    <button class="filter-btn" onclick="filterFiles('audio')"><i data-lucide="music"></i> Audio</button>
+                    <button class="filter-btn" onclick="filterFiles('image')"><i data-lucide="image"></i> Image</button>
+                    <button class="filter-btn" onclick="filterFiles('document')"><i data-lucide="file-text"></i>
+                        Docs</button>
+                    <button class="filter-btn" onclick="filterFiles('folder')"><i data-lucide="folder"></i>
+                        Folders</button>
+                </div>
+
+                <div class="view-controls">
+                    <button class="icon-btn" onclick="toggleView()" title="Toggle Grid/List (Ctrl+G)">
+                        <i data-lucide="layout-list" id="viewIcon"></i>
+                    </button>
+                    <button class="icon-btn" onclick="toggleTheme()" title="Toggle Theme (Shift+T)">
+                        <i data-lucide="moon" id="themeIcon"></i>
+                    </button>
+                    <button class="icon-btn" onclick="toggleDistractionFreeFileManager()"
+                        title="Distraction Free Mode (Ctrl+Shift+D)" id="distractionFreeFileBtn">
+                        <i data-lucide="eye-off"></i>
+                    </button>
+                    <button class="icon-btn" onclick="toggleBatchMode()" title="Batch Mode">
+                        <i data-lucide="check-square"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="breadcrumb" id="breadcrumb">
+                <span class="breadcrumb-item active"><i data-lucide="home"></i> Root</span>
+            </div>
+
+            <div class="file-grid" id="fileGrid">
+                <div class="empty-state">
+                    <i data-lucide="server-off" style="width: 56px; height: 56px;"></i>
+                    <p>No Server Connected</p>
+                    <p>Connect your local server to view files.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <button class="df-fab" onclick="toggleDistractionFreeFileManager()" title="Exit Distraction Free Mode">
+        <i data-lucide="minimize"></i>
+    </button>
+
+    <div id="osd"></div>
+    <div id="contextMenu" class="context-menu" style="display: none;"></div>
+
+    <script src="js/utils.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/keyboard-shortcuts.js"></script>
+    <script src="js/device-tracker.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/file-manager.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

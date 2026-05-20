@@ -1,0 +1,9 @@
+2026-04-20 19:32:39.784 [http-nio-0.0.0.0-9090-exec-8] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: Audio/Akhiyaan Gulaab.mp3, Bytes: 6.60 MB, Duration: 0ms
+2026-04-20 19:34:05.644 [http-nio-0.0.0.0-9090-exec-3] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: Audio/Akhiyaan Gulaab.mp3, Bytes: 6.60 MB, Duration: 0ms
+2026-04-20 19:34:23.693 [http-nio-0.0.0.0-9090-exec-4] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: 12 Angry Men.mkv, Bytes: 886.69 MB, Duration: 0ms
+2026-04-20 19:34:23.710 [http-nio-0.0.0.0-9090-exec-9] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: 12 Angry Men.mkv, Bytes: 1.94 KB, Duration: 0ms
+2026-04-20 19:34:27.238 [http-nio-0.0.0.0-9090-exec-2] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: 12 Angry Men.mkv, Bytes: 886.22 MB, Duration: 0ms
+2026-04-20 19:34:45.058 [http-nio-0.0.0.0-9090-exec-7] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: Amplifier.mp3, Bytes: 3.50 MB, Duration: 0ms
+2026-04-20 19:35:45.437 [http-nio-0.0.0.0-9090-exec-10] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: From Paris With Love.mkv, Bytes: 1.00 GB, Duration: 0ms
+2026-04-20 19:35:45.452 [http-nio-0.0.0.0-9090-exec-5] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: From Paris With Love.mkv, Bytes: 25.21 KB, Duration: 0ms
+2026-04-20 19:35:47.051 [http-nio-0.0.0.0-9090-exec-9] INFO  o.v.n.service.TransferLogger - Media Stream - Device: 127.0.0.1, Session: mz1gay-1776692999599, File: From Paris With Love.mkv, Bytes: 1.00 GB, Duration: 0ms
